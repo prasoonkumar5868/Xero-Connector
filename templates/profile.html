@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Xero Connector - Profile</title>
+</head>
+<body>
+  <h1>Xero Connector</h1>
+  <p>You are logged in. Choose what to retrieve:</p>
+  <ul>
+    <li><a href="{{ url_for('data', kind='organisation') }}">Organisation</a></li>
+    <li><a href="{{ url_for('data', kind='accounts') }}">Accounts</a></li>
+    <li><a href="{{ url_for('data', kind='contacts') }}">Contacts</a></li>
+    <li><a href="{{ url_for('data', kind='invoices_recent') }}">Recent Invoices</a></li>
+    <li><a href="{{ url_for('data', kind='invoices_by_status', status='AUTHORISED') }}">Invoices by Status (AUTHORISED)</a></li>
+    <li><a href="{{ url_for('data', kind='payments_recent') }}">Recent Payments</a></li>
+    <li><a href="{{ url_for('data', kind='bank_transactions_recent') }}">Recent Bank Transactions</a></li>
+   
+  </ul>
+  <p><a href="{{ url_for('logout') }}">Logout</a></p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Xero Connector</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    h1 { color: #0077b6; }
+    a.button {
+      display: inline-block; padding: 10px 20px; margin-top: 20px;
+      background: #0077b6; color: white; text-decoration: none; border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Xero Connector</h1>
+  {% if user %}
+    <p>Welcome, {{ user.name or user.legal_name }}!</p>
+    <a class="button" href="{{ url_for('profile') }}">Go to Profile</a>
+    <a class="button" href="{{ url_for('logout') }}">Logout</a>
+  {% else %}
+    <p>Please log in with your Xero account to continue.</p>
+    <a class="button" href="{{ url_for('login') }}">Login with Xero</a>
+  {% endif %}
+</body>
+</html>
